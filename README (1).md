@@ -1,1 +1,0 @@
-# ASE_section_2_batch_1
